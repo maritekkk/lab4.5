@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AP\\lab4.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E130B54-695A-458E-B74C-173B71239EE8}|lab4.5.vcxproj|C:\\AP\\lab4.5\\lab4.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E130B54-695A-458E-B74C-173B71239EE8}|lab4.5.vcxproj|solutionrelative:lab4.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab4.5.cpp",
+              "DocumentMoniker": "C:\\AP\\lab4.5\\lab4.5.cpp",
+              "RelativeDocumentMoniker": "lab4.5.cpp",
+              "ToolTip": "C:\\AP\\lab4.5\\lab4.5.cpp",
+              "RelativeToolTip": "lab4.5.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T17:41:19.354Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
